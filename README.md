@@ -1,6 +1,6 @@
 # 🚀 Cracking DSA, One Problem at a Time (C++)
 
-My C++ and Data Structures & Algorithms practice, organised topic by topic. These are solutions I wrote while learning through the PW course.
+My C++ and Data Structures & Algorithms practice. These are solutions I wrote while learning through the PW course.
 
 ## 🎯 Why this repo
 
@@ -10,18 +10,16 @@ My C++ and Data Structures & Algorithms practice, organised topic by topic. Thes
 
 ## 📂 Structure
 
-Each topic gets its own folder:
-
 ```
 cpp-dsa-journey/
-├── 01-basics/
-├── 02-arrays/
-├── 03-strings/
-├── 04-recursion/
+├── C++ code files.zip   # all C++ solutions
+├── LICENSE
 └── README.md
 ```
 
 ## ▶️ Run a solution
+
+Download and extract **C++ code files.zip**, open the extracted folder, then run:
 
 ```bash
 g++ filename.cpp -o solution
@@ -30,7 +28,7 @@ g++ filename.cpp -o solution
 
 ## 📈 Progress
 
-This is a work in progress. New solutions are added as I move through each topic.
+This is a work in progress. New solutions are added as I learn.
 
 ## 👩‍💻 Author
 

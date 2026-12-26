@@ -12,16 +12,41 @@ My C++ and Data Structures & Algorithms practice. These are solutions I wrote wh
 
 ```
 cpp-dsa-journey/
-├── C++ code files.zip   # all C++ solutions
+├── 2D_Arrays/
+├── Advanced_Sorting_Algos/
+├── Arrays/
+├── BST/
+├── Backtracking/
+├── Basic_Sorting_Algos/
+├── Basics/
+├── Binary_Search/
+├── Binary_Trees/
+├── Conditionals/
+├── Cpp_One_Shot/
+├── Functions/
+├── Greedy/
+├── Hashmaps/
+├── Heaps/
+├── Linked_List/
+├── Loops/
+├── OOPS/
+├── PatternPrinting/
+├── Pointers/
+├── Queues/
+├── Recursion/
+├── Stacks/
+├── Strings/
 ├── LICENSE
 └── README.md
 ```
 
 ## ▶️ Run a solution
 
-Download and extract **C++ code files.zip**, open the extracted folder, then run:
+Clone the repo, open a topic folder, then compile and run:
 
 ```bash
+git clone https://github.com/himshreyamondal-code/cpp-dsa-journey.git
+cd cpp-dsa-journey/Arrays
 g++ filename.cpp -o solution
 ./solution
 ```
